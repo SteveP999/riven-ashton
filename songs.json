@@ -13,7 +13,13 @@
     "cover": "images/covers/riven-ashton-not-my-problem-cover.png",
     "audio": "https://www.dropbox.com/scl/fi/y03actqcdhgfkwhnzflq6/riven-ashton-not-my-problem-MP3-mastered.mp3?rlkey=vmtoi22orghqg0nqy84ghtf5r&raw=1",
     "audioSrc": "https://www.dropbox.com/scl/fi/y03actqcdhgfkwhnzflq6/riven-ashton-not-my-problem-MP3-mastered.mp3?rlkey=vmtoi22orghqg0nqy84ghtf5r&raw=1",
-    "videos": [],
+    "videos": [
+      {
+        "youtube": "https://youtu.be/M96SAF1Kojs",
+        "title": "Official Video",
+        "order": 1
+      }
+    ],
     "includeOnRadio": false,
     "includeOnHomepage": false,
     "explicit": false,
@@ -32,7 +38,7 @@
     "album": "Since You Asked",
     "trackNumber": 2,
     "albumOrder": 2,
-    "albumCover": "",
+    "albumCover": "images/covers/riven-ashton-since-you-asked-ALBUM-cover.png",
     "type": "single",
     "isLatest": true,
     "cover": "images/covers/riven-ashton-don-t-test-me-cover.png",
@@ -43,6 +49,10 @@
     "includeOnHomepage": true,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   }
 ]
